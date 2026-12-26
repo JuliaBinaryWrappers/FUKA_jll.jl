@@ -1,386 +1,386 @@
 [[FUKA]]
 arch = "aarch64"
-git-tree-sha1 = "9ef21d8e89536894940aaef9ffe5ec4ab2193048"
+git-tree-sha1 = "0e81764c2d7b58209764e1b694ed7cea0b0755d1"
 mpi = "mpiabi"
 os = "macos"
 
     [[FUKA.download]]
-    sha256 = "d2653b4ce2953f580663a17a25e2c8e5a4cb955be16fae225eb7e6cc533e34ce"
-    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.3.1+0/FUKA.v2.3.1.aarch64-apple-darwin-mpi+mpiabi.tar.gz"
+    sha256 = "1f9c1714ed71abb915d9b676bce09c060d440a696163c01710f283cd54051276"
+    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.4.4+0/FUKA.v2.4.4.aarch64-apple-darwin-mpi+mpiabi.tar.gz"
 [[FUKA]]
 arch = "aarch64"
-git-tree-sha1 = "a15a9b479c53d140dd2acc98015e4c50a0addcdf"
+git-tree-sha1 = "477bb4af7ec02bc5c358fc19c86603b77bf21570"
 mpi = "mpich"
 os = "macos"
 
     [[FUKA.download]]
-    sha256 = "9b4c14ef4e4d03d6d9a5c4fffe5cef8a6eb234447fe6e5cb61b479852863be28"
-    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.3.1+0/FUKA.v2.3.1.aarch64-apple-darwin-mpi+mpich.tar.gz"
+    sha256 = "bedb807d9184783f658750ac58fede6d2262a59389fdaf4b96d2a24d345e104b"
+    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.4.4+0/FUKA.v2.4.4.aarch64-apple-darwin-mpi+mpich.tar.gz"
 [[FUKA]]
 arch = "aarch64"
-git-tree-sha1 = "5702c3c9909a7dca0278b114cb720ac7dcca3838"
+git-tree-sha1 = "70235fbb55e5ac0e917340e2449be1f899c61436"
 mpi = "mpitrampoline"
 os = "macos"
 
     [[FUKA.download]]
-    sha256 = "2a8d81e5eef7556efbd089744d83db0ae38dd5f0f5e9bcc6b793b0e4549164da"
-    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.3.1+0/FUKA.v2.3.1.aarch64-apple-darwin-mpi+mpitrampoline.tar.gz"
+    sha256 = "eabca6806fc64f39bc5c6ebcc1681cda9bd4b94f98d846c6243c1d760e3c9ff7"
+    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.4.4+0/FUKA.v2.4.4.aarch64-apple-darwin-mpi+mpitrampoline.tar.gz"
 [[FUKA]]
 arch = "aarch64"
-git-tree-sha1 = "9bbfd065eb9c761ad63f94500d2cce5af0eaae79"
+git-tree-sha1 = "9dcb3c610e757bf8b350d8c84d040821ff664684"
 mpi = "openmpi"
 os = "macos"
 
     [[FUKA.download]]
-    sha256 = "b1e4ed92a265a75bcc21246f6aaca609697458c5dce9d7a5ae5b12a86e2bbd7d"
-    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.3.1+0/FUKA.v2.3.1.aarch64-apple-darwin-mpi+openmpi.tar.gz"
+    sha256 = "00c0057371a20142c8332fb72057c741a57973ea9cd079e6a881487e253c8782"
+    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.4.4+0/FUKA.v2.4.4.aarch64-apple-darwin-mpi+openmpi.tar.gz"
 [[FUKA]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "ecf736f67db8601f9aa9eb1168cbd811a755b9bd"
+git-tree-sha1 = "7b0ddafe876099dc9fbea5d9a4579008e6c68a6e"
 libc = "glibc"
 mpi = "mpiabi"
 os = "linux"
 
     [[FUKA.download]]
-    sha256 = "f24c509e65042bc23d1e872fba0e7eee36c83138db5157568bf02937f71deac9"
-    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.3.1+0/FUKA.v2.3.1.aarch64-linux-gnu-cxx11-mpi+mpiabi.tar.gz"
+    sha256 = "f03e838272a4205e55e69d4e975d2ebaeee2ca8ad2a36f59697535b1be7ae232"
+    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.4.4+0/FUKA.v2.4.4.aarch64-linux-gnu-cxx11-mpi+mpiabi.tar.gz"
 [[FUKA]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "e3389cec0193832ceee457ddd3cd57bef0af7593"
+git-tree-sha1 = "a5d924577de4390d2b67efc19f6f07d7d7ebc5e5"
 libc = "glibc"
 mpi = "mpich"
 os = "linux"
 
     [[FUKA.download]]
-    sha256 = "bd892a9e260ef53b4d7fabd63bf5f570d4bf6f1b8e9d790ba6e2babd48264338"
-    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.3.1+0/FUKA.v2.3.1.aarch64-linux-gnu-cxx11-mpi+mpich.tar.gz"
+    sha256 = "52ef91894cd3a3f7c7828b6c7165b7c5140b2152ea98c3c0ba81fc12e4185546"
+    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.4.4+0/FUKA.v2.4.4.aarch64-linux-gnu-cxx11-mpi+mpich.tar.gz"
 [[FUKA]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "d9e34263ecb4a4cb4480fc8e81d7109ae5a150c9"
+git-tree-sha1 = "a6a186041d30ed56fc66e73da83fa0b8d822d394"
 libc = "glibc"
 mpi = "mpitrampoline"
 os = "linux"
 
     [[FUKA.download]]
-    sha256 = "c3a492e5f862cf944ac3730efc7188e47852da6efac71d6e38d6d917539b8ba5"
-    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.3.1+0/FUKA.v2.3.1.aarch64-linux-gnu-cxx11-mpi+mpitrampoline.tar.gz"
+    sha256 = "1455b523a2268bb647d2236259570e615e0b3b618fd95b3a989abd247fa9e788"
+    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.4.4+0/FUKA.v2.4.4.aarch64-linux-gnu-cxx11-mpi+mpitrampoline.tar.gz"
 [[FUKA]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "4d566613c9f216115c42c67b9fe3907b43b9b79f"
+git-tree-sha1 = "262702f946afc1191196c24182669fbd564051e8"
 libc = "glibc"
 mpi = "openmpi"
 os = "linux"
 
     [[FUKA.download]]
-    sha256 = "59403e847ccfede3732e06bef9e00531ce00a4ebec4454e858fa675b3f416c52"
-    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.3.1+0/FUKA.v2.3.1.aarch64-linux-gnu-cxx11-mpi+openmpi.tar.gz"
+    sha256 = "5cf702e6bd47386608108d82caf0e9e1a888c76feeb1c8d68f8975f3c351e989"
+    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.4.4+0/FUKA.v2.4.4.aarch64-linux-gnu-cxx11-mpi+openmpi.tar.gz"
 [[FUKA]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "0dd51a75166014a64278dd5858a63362aae0e845"
+git-tree-sha1 = "5e0207a1ce16a8378b9356f530d46d75ce99e3fa"
 libc = "musl"
 mpi = "mpiabi"
 os = "linux"
 
     [[FUKA.download]]
-    sha256 = "7c3c1ea6ad2e3b44376bd727b56e9aba6a71e28e40d96e5f67f93cc388ec8b6d"
-    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.3.1+0/FUKA.v2.3.1.aarch64-linux-musl-cxx11-mpi+mpiabi.tar.gz"
+    sha256 = "d2f0513aa2335d424441d338d8d70bc73ee7f11fd0e21bfc683a440be4ab6070"
+    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.4.4+0/FUKA.v2.4.4.aarch64-linux-musl-cxx11-mpi+mpiabi.tar.gz"
 [[FUKA]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "d46b09f56ca00a6eb0a80bd6c4682a47a5db93b0"
+git-tree-sha1 = "410bb8a44843604e13b9aed664cdf45ec55d14fd"
 libc = "musl"
 mpi = "mpich"
 os = "linux"
 
     [[FUKA.download]]
-    sha256 = "6339f7f1b9bce59324ac6251aa6599647bf16ba0573ec1116ba8843467b44bbe"
-    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.3.1+0/FUKA.v2.3.1.aarch64-linux-musl-cxx11-mpi+mpich.tar.gz"
+    sha256 = "618604fb724301ad8d2e8182f22fbbc624bc16aae3b94d4f395ec81aa9784f96"
+    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.4.4+0/FUKA.v2.4.4.aarch64-linux-musl-cxx11-mpi+mpich.tar.gz"
 [[FUKA]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "bdf29ae7dc0e79010f4c6817f7de0aabe9fc3f8c"
+git-tree-sha1 = "80b5e20f62310095ccbb9df2f3c23cbae5ee0788"
 libc = "musl"
 mpi = "openmpi"
 os = "linux"
 
     [[FUKA.download]]
-    sha256 = "a881bfd8efe26e5805ab84a24504e75d21ee680d79e857ae9ea1b75491a38468"
-    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.3.1+0/FUKA.v2.3.1.aarch64-linux-musl-cxx11-mpi+openmpi.tar.gz"
+    sha256 = "ec4277495fa07b99cf6d9d476b67725e0ef352a09ef4060b37a64e7d92570bf2"
+    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.4.4+0/FUKA.v2.4.4.aarch64-linux-musl-cxx11-mpi+openmpi.tar.gz"
 [[FUKA]]
 arch = "aarch64"
-git-tree-sha1 = "7544ca828474015720c296497dd316557f25ff60"
+git-tree-sha1 = "9355b03d09fa85ef23ef47cf9e47aa949edf297d"
 mpi = "mpiabi"
 os = "freebsd"
 
     [[FUKA.download]]
-    sha256 = "dfa81645195051ca4b754decded0b74fc025d31ff150899edc48334984163dcb"
-    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.3.1+0/FUKA.v2.3.1.aarch64-unknown-freebsd-mpi+mpiabi.tar.gz"
+    sha256 = "3b809ae2701da0c4d01317a4ff5df652bf67d6a0fcfb75429e616ee48e203dd7"
+    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.4.4+0/FUKA.v2.4.4.aarch64-unknown-freebsd-mpi+mpiabi.tar.gz"
 [[FUKA]]
 arch = "aarch64"
-git-tree-sha1 = "66907ca25f408ef89f36fd3c09c5110db7bbd0b1"
+git-tree-sha1 = "148e532bef030ac37bc9ef651b1ff4a1e76651fe"
 mpi = "mpich"
 os = "freebsd"
 
     [[FUKA.download]]
-    sha256 = "adaf7d90b3cee0cad58e740fcb74f354783d49a138c2d870d667f81b139d0664"
-    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.3.1+0/FUKA.v2.3.1.aarch64-unknown-freebsd-mpi+mpich.tar.gz"
+    sha256 = "a5108a336a6031f15b191a1576692c1fb44bfe379a588a17771f92f90f54561a"
+    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.4.4+0/FUKA.v2.4.4.aarch64-unknown-freebsd-mpi+mpich.tar.gz"
 [[FUKA]]
 arch = "aarch64"
-git-tree-sha1 = "d5242af211c1ccb8b115777e99d8e1f58aea9698"
+git-tree-sha1 = "95393cbc91bad28e798d524ace27b673b06d7e4d"
 mpi = "mpitrampoline"
 os = "freebsd"
 
     [[FUKA.download]]
-    sha256 = "b642e9aaeaba34affd33baa2c8a10bee49de8567faee217e13a927dbda1e8205"
-    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.3.1+0/FUKA.v2.3.1.aarch64-unknown-freebsd-mpi+mpitrampoline.tar.gz"
+    sha256 = "c2972804166f93fee5bf9b620352e31f6e18df7658822a83ee510a75f600cf04"
+    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.4.4+0/FUKA.v2.4.4.aarch64-unknown-freebsd-mpi+mpitrampoline.tar.gz"
 [[FUKA]]
 arch = "aarch64"
-git-tree-sha1 = "e71699cf7f7ccaa5cc418b464d552b8c9b677931"
+git-tree-sha1 = "5de4257c6406a7278aaea5720f15fac49f7c26c6"
 mpi = "openmpi"
 os = "freebsd"
 
     [[FUKA.download]]
-    sha256 = "1a7de405300278355192dd28fc04a9bc08aa27993693089bbd2071cb92d8c38d"
-    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.3.1+0/FUKA.v2.3.1.aarch64-unknown-freebsd-mpi+openmpi.tar.gz"
+    sha256 = "ce20f9c22f87327d71491612f4041320d382e61c96807c045c4fa333ca7f4052"
+    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.4.4+0/FUKA.v2.4.4.aarch64-unknown-freebsd-mpi+openmpi.tar.gz"
 [[FUKA]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "c157fd4a00aaa961af01d9339eda242c1deb0407"
+git-tree-sha1 = "637feb51dcb7f54d656f0f625635691a914be3fa"
 libc = "glibc"
 mpi = "mpiabi"
 os = "linux"
 
     [[FUKA.download]]
-    sha256 = "2894704235e90578f3d4f8040fb237974d9769f032a2ad29a5e4e86db815b6e5"
-    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.3.1+0/FUKA.v2.3.1.powerpc64le-linux-gnu-cxx11-mpi+mpiabi.tar.gz"
+    sha256 = "b6a86c6304d121fb6c1f83661250f4185b731992591338b7acf30ad4b1c2d291"
+    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.4.4+0/FUKA.v2.4.4.powerpc64le-linux-gnu-cxx11-mpi+mpiabi.tar.gz"
 [[FUKA]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "ca45e09acb666a9f80df0e86c6e683179dc460b1"
+git-tree-sha1 = "d7fed56511dc72cf816f2a9818760e6c9fcdfa1b"
 libc = "glibc"
 mpi = "mpich"
 os = "linux"
 
     [[FUKA.download]]
-    sha256 = "ea068399db9458c12d5dc1129594324b9349d28fd4a645c0dbe790c0f1e2d2e3"
-    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.3.1+0/FUKA.v2.3.1.powerpc64le-linux-gnu-cxx11-mpi+mpich.tar.gz"
+    sha256 = "b468ea748903fc8430aa0745a3b29b193129ea980bcdabdbbda114b1be2afc88"
+    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.4.4+0/FUKA.v2.4.4.powerpc64le-linux-gnu-cxx11-mpi+mpich.tar.gz"
 [[FUKA]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "c0683c0681cf4af6630d803ba7307e934bac078f"
+git-tree-sha1 = "7290fd5558edab048a64e84ec110f690dfa9663d"
 libc = "glibc"
 mpi = "mpitrampoline"
 os = "linux"
 
     [[FUKA.download]]
-    sha256 = "b676f802479aefc6dd66c88412d3c3e478208883559151faabd109c50d9da5dc"
-    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.3.1+0/FUKA.v2.3.1.powerpc64le-linux-gnu-cxx11-mpi+mpitrampoline.tar.gz"
+    sha256 = "15e2559bacca0ff3bbc0c62527b1b682b7fd23206022f204850a5d63eb1d3935"
+    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.4.4+0/FUKA.v2.4.4.powerpc64le-linux-gnu-cxx11-mpi+mpitrampoline.tar.gz"
 [[FUKA]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "071b44da3e6cfca926064657081400f0b030e498"
+git-tree-sha1 = "7fa0b70db8a6aab1fb2218a6f91ee00481bc9656"
 libc = "glibc"
 mpi = "openmpi"
 os = "linux"
 
     [[FUKA.download]]
-    sha256 = "cdc6d414847633e19f2575002a5145935b14c9ed046509a53ecbe7c32a45448b"
-    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.3.1+0/FUKA.v2.3.1.powerpc64le-linux-gnu-cxx11-mpi+openmpi.tar.gz"
+    sha256 = "c0f8bbb4736373e188087e65f21f39141f9ab22ddd01472acfe85203faad4f94"
+    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.4.4+0/FUKA.v2.4.4.powerpc64le-linux-gnu-cxx11-mpi+openmpi.tar.gz"
 [[FUKA]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "f57c3930071d458ba6f956cf54c25239bd72728a"
+git-tree-sha1 = "4b9d89965f5a9120bdd770d091ebe3e1d864f82b"
 libc = "glibc"
 mpi = "mpiabi"
 os = "linux"
 
     [[FUKA.download]]
-    sha256 = "57e6f3c256fd8617097b07a9045d27c5e49117abb791b08832b353529ecf29e1"
-    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.3.1+0/FUKA.v2.3.1.riscv64-linux-gnu-cxx11-mpi+mpiabi.tar.gz"
+    sha256 = "78d6fc40d523302efe058449e3a87bf0fe983fd8c58f97b85946bcea0d45abfa"
+    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.4.4+0/FUKA.v2.4.4.riscv64-linux-gnu-cxx11-mpi+mpiabi.tar.gz"
 [[FUKA]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "83acb8f780ddc3c4d0adb57c0cfc8f49d6227dc7"
+git-tree-sha1 = "12cb1cd9272fd3356885944c46eec355a30321da"
 libc = "glibc"
 mpi = "mpich"
 os = "linux"
 
     [[FUKA.download]]
-    sha256 = "6dd924ab96e95aca0b31c003735d1f4d818910b46eb214e24d04a1c2b0d310db"
-    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.3.1+0/FUKA.v2.3.1.riscv64-linux-gnu-cxx11-mpi+mpich.tar.gz"
+    sha256 = "6c1b2f044045586cc325ce275a0402b4cf7e0234a639a50ef85fb4490155c69a"
+    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.4.4+0/FUKA.v2.4.4.riscv64-linux-gnu-cxx11-mpi+mpich.tar.gz"
 [[FUKA]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "c2b07c3c21cad297f6f6c2e175ae15b4b0435267"
+git-tree-sha1 = "1258096ed2325ce43b1adfe6762ca61b61de9471"
 libc = "glibc"
 mpi = "mpitrampoline"
 os = "linux"
 
     [[FUKA.download]]
-    sha256 = "8bdc887011ad82825aa32ac16b59ce98b7b5f2c8bc9a92764a2aa551154383e4"
-    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.3.1+0/FUKA.v2.3.1.riscv64-linux-gnu-cxx11-mpi+mpitrampoline.tar.gz"
+    sha256 = "0861646c5cd32136216a1528cb4a08f7c3151d77a2b3ac14098aaa2a85afe85b"
+    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.4.4+0/FUKA.v2.4.4.riscv64-linux-gnu-cxx11-mpi+mpitrampoline.tar.gz"
 [[FUKA]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "42c0e8188a2a3bff9febcb40623a1f982ea90eb3"
+git-tree-sha1 = "5e792de6010791103dd99717fe6ee214154d983c"
 libc = "glibc"
 mpi = "openmpi"
 os = "linux"
 
     [[FUKA.download]]
-    sha256 = "e081534480a8d92bce82aa80d9a0cf9ddec2dff79970d79164a4e43e81fafe37"
-    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.3.1+0/FUKA.v2.3.1.riscv64-linux-gnu-cxx11-mpi+openmpi.tar.gz"
+    sha256 = "50f6a56ec83f3b1df301cdafe0521b21a97f173d790f09c04d6a0d9150553432"
+    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.4.4+0/FUKA.v2.4.4.riscv64-linux-gnu-cxx11-mpi+openmpi.tar.gz"
 [[FUKA]]
 arch = "x86_64"
-git-tree-sha1 = "2af87f36a292a1d80b5a95daaf4db942fc9ce44c"
+git-tree-sha1 = "e747dd97e76c87bd331c74cf1a5e63410df20f88"
 mpi = "mpiabi"
 os = "macos"
 
     [[FUKA.download]]
-    sha256 = "7838270b03f8142d91751c6d4f78b5f781bd13a174717358bcf564ac48ef7e5f"
-    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.3.1+0/FUKA.v2.3.1.x86_64-apple-darwin-mpi+mpiabi.tar.gz"
+    sha256 = "7a962a3316b54316131722a0239c9a353977354171017d3ea399c60a4644b0f1"
+    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.4.4+0/FUKA.v2.4.4.x86_64-apple-darwin-mpi+mpiabi.tar.gz"
 [[FUKA]]
 arch = "x86_64"
-git-tree-sha1 = "1f6b914b52eabde747b3d94de91cb2b2078fbc74"
+git-tree-sha1 = "baf79bc7b290c928e17dfb425f93ad83c5996ffe"
 mpi = "mpich"
 os = "macos"
 
     [[FUKA.download]]
-    sha256 = "5a855f29111bb586930a726299531ad88ef4f9abc35dac5279e60506a72e2082"
-    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.3.1+0/FUKA.v2.3.1.x86_64-apple-darwin-mpi+mpich.tar.gz"
+    sha256 = "9e9ce952406cfa62b3d3bc7d79ca65e42ff00263798865877b50f07fd8f37153"
+    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.4.4+0/FUKA.v2.4.4.x86_64-apple-darwin-mpi+mpich.tar.gz"
 [[FUKA]]
 arch = "x86_64"
-git-tree-sha1 = "a28814fe6163e87ee0c2c93b5304f55485c8ab7f"
+git-tree-sha1 = "ef69a0c6b06782cb19fbaa36c16c30666f7a6132"
 mpi = "mpitrampoline"
 os = "macos"
 
     [[FUKA.download]]
-    sha256 = "8a00f049d19a21d4eaf59d3073ee0c80329aceb8ff91efd5b1d44f78fad9ee72"
-    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.3.1+0/FUKA.v2.3.1.x86_64-apple-darwin-mpi+mpitrampoline.tar.gz"
+    sha256 = "e8017782d21314a23733c24519dfbd7b06a042627a31095ab2d05298bacf6e7b"
+    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.4.4+0/FUKA.v2.4.4.x86_64-apple-darwin-mpi+mpitrampoline.tar.gz"
 [[FUKA]]
 arch = "x86_64"
-git-tree-sha1 = "3dabf2ee4438d5099ae37a6aaa7c0e7106d1cb35"
+git-tree-sha1 = "839e23bb431ac2e641a273d35be7239045a16288"
 mpi = "openmpi"
 os = "macos"
 
     [[FUKA.download]]
-    sha256 = "4d4b076d3071cdeb9ce03717cb959ebaaccdb09ad13c4d96836b1ab58b536e63"
-    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.3.1+0/FUKA.v2.3.1.x86_64-apple-darwin-mpi+openmpi.tar.gz"
+    sha256 = "ca0f4eaa75bbeb6dda55ba8e5c4e431aa0b70043ab861442f32c7b1e24e45467"
+    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.4.4+0/FUKA.v2.4.4.x86_64-apple-darwin-mpi+openmpi.tar.gz"
 [[FUKA]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "507e0f6a43977a680649137cfcd669ecb329c022"
+git-tree-sha1 = "116cda8c07dc127c38776c814e4560264a12e10e"
 libc = "glibc"
 mpi = "mpiabi"
 os = "linux"
 
     [[FUKA.download]]
-    sha256 = "ee2e61413428a8d2cafa4d37a4cd87482ce109d9f8b44297a4517bcdffad86a3"
-    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.3.1+0/FUKA.v2.3.1.x86_64-linux-gnu-cxx11-mpi+mpiabi.tar.gz"
+    sha256 = "3e1c35c8487485aea5fe7f986a7d18972249d1040c2d715bd48cd4042ca3b222"
+    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.4.4+0/FUKA.v2.4.4.x86_64-linux-gnu-cxx11-mpi+mpiabi.tar.gz"
 [[FUKA]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "2001db851d716695d45b0612efc858d8bca07758"
+git-tree-sha1 = "42aa39d24754804e65df5b05ba8aede4680f585c"
 libc = "glibc"
 mpi = "mpich"
 os = "linux"
 
     [[FUKA.download]]
-    sha256 = "62cc3310397461951f7b1db9e01dd7da5c989c66c4d44c3d1280903b70a88c1e"
-    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.3.1+0/FUKA.v2.3.1.x86_64-linux-gnu-cxx11-mpi+mpich.tar.gz"
+    sha256 = "9520afee0bd03fb0153c1d49a21e15ae13b1e599c38a430f84b879b5f82f2591"
+    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.4.4+0/FUKA.v2.4.4.x86_64-linux-gnu-cxx11-mpi+mpich.tar.gz"
 [[FUKA]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "b4f8910e6a1dfab49abaa5dd8e804fd12f834abd"
+git-tree-sha1 = "1c6945eb14ee522732c86b253437e92bf9cbfd94"
 libc = "glibc"
 mpi = "mpitrampoline"
 os = "linux"
 
     [[FUKA.download]]
-    sha256 = "95c95012a4a90e9234306defb772f5fa3488ed214b9ab53d222e6e6f833bd118"
-    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.3.1+0/FUKA.v2.3.1.x86_64-linux-gnu-cxx11-mpi+mpitrampoline.tar.gz"
+    sha256 = "62cda9014916bcb3d9ef0d58d5bd40a7c58868827911cdbd4dfe53462d7e0821"
+    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.4.4+0/FUKA.v2.4.4.x86_64-linux-gnu-cxx11-mpi+mpitrampoline.tar.gz"
 [[FUKA]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "2270a09fd3b1d182008e0cc7c2c035d055eea0fa"
+git-tree-sha1 = "9f150296578e006602dd36c5105e9da785be9e2e"
 libc = "glibc"
 mpi = "openmpi"
 os = "linux"
 
     [[FUKA.download]]
-    sha256 = "f27b10bdcf8426c30f0061c1b337e14a89b4c5e866969879186d7d32bdd0cb40"
-    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.3.1+0/FUKA.v2.3.1.x86_64-linux-gnu-cxx11-mpi+openmpi.tar.gz"
+    sha256 = "020ac8c5b442ce0c6e36998b9a94c0f68b237581a791af0d9006fd0b1dfbd5f3"
+    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.4.4+0/FUKA.v2.4.4.x86_64-linux-gnu-cxx11-mpi+openmpi.tar.gz"
 [[FUKA]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "22fb8c17b415c912f26ecc77779c21225192202a"
+git-tree-sha1 = "bba4db49e36801b6626d4c7bd07f2914249e9ddf"
 libc = "musl"
 mpi = "mpiabi"
 os = "linux"
 
     [[FUKA.download]]
-    sha256 = "97edf7493d045338a26fe1ea4f4ae9993c0266d28aad6666897fefaa62f596a4"
-    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.3.1+0/FUKA.v2.3.1.x86_64-linux-musl-cxx11-mpi+mpiabi.tar.gz"
+    sha256 = "f58c63e4656dc3fcf905ae67a9f8d1b12c535dc06a875824b2751a0c3ba89d3d"
+    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.4.4+0/FUKA.v2.4.4.x86_64-linux-musl-cxx11-mpi+mpiabi.tar.gz"
 [[FUKA]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "8ea90e082015de9e02cf960019696b0643aab564"
+git-tree-sha1 = "6feaffc80a5c014e001ea24e10b9f3e6d6c9f4f8"
 libc = "musl"
 mpi = "mpich"
 os = "linux"
 
     [[FUKA.download]]
-    sha256 = "35889a17bb23f1a5b75660917f9805039d5dafcb8c5ffe4f4ea7afd07a9fb859"
-    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.3.1+0/FUKA.v2.3.1.x86_64-linux-musl-cxx11-mpi+mpich.tar.gz"
+    sha256 = "7fd8fda857b4ef48cfdd9ebb92226eb4639dcfe771b567872b053143375c1a13"
+    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.4.4+0/FUKA.v2.4.4.x86_64-linux-musl-cxx11-mpi+mpich.tar.gz"
 [[FUKA]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "33a20d7e9f4fce208225300f251c93237750abc3"
+git-tree-sha1 = "ff8c549bda59fc4475044dcb1057ba2377f8aea9"
 libc = "musl"
 mpi = "openmpi"
 os = "linux"
 
     [[FUKA.download]]
-    sha256 = "53cf7352fdbc3c4467059ed3496576db6e86457af6947c237be49707b13831cd"
-    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.3.1+0/FUKA.v2.3.1.x86_64-linux-musl-cxx11-mpi+openmpi.tar.gz"
+    sha256 = "621154cd8da32156272ba2643141bcfe7222d6b1e878dc02a5fa62b3603223c9"
+    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.4.4+0/FUKA.v2.4.4.x86_64-linux-musl-cxx11-mpi+openmpi.tar.gz"
 [[FUKA]]
 arch = "x86_64"
-git-tree-sha1 = "d25ff807427d86f989572733c20ff78b9c5dfa39"
+git-tree-sha1 = "b17bd6270d262e192d8724cee16df580cf863b9d"
 mpi = "mpiabi"
 os = "freebsd"
 
     [[FUKA.download]]
-    sha256 = "36158156e23d3f461d88bf5829f390561022b4d96f7f3674dff4ecd02c0b72cc"
-    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.3.1+0/FUKA.v2.3.1.x86_64-unknown-freebsd-mpi+mpiabi.tar.gz"
+    sha256 = "ecb39ca2168e756b585a8ebe5f786a93c9a740d3cfc48542751e6b5ed90ed7c8"
+    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.4.4+0/FUKA.v2.4.4.x86_64-unknown-freebsd-mpi+mpiabi.tar.gz"
 [[FUKA]]
 arch = "x86_64"
-git-tree-sha1 = "d740d2e28e4cb1ae32d1fb0f70efefb8da49de62"
+git-tree-sha1 = "7183d2fad474fbdc7c7ff4b281f8ae29d3fbe9a1"
 mpi = "mpich"
 os = "freebsd"
 
     [[FUKA.download]]
-    sha256 = "ce6ab728f0fa12d6bb9adb30ca792cfc54bbd22279e11cb86fcec559e32c7abe"
-    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.3.1+0/FUKA.v2.3.1.x86_64-unknown-freebsd-mpi+mpich.tar.gz"
+    sha256 = "78ac47db3d24c150501e43b2ded870a09186686cc6c05c0373003ebb6985adfe"
+    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.4.4+0/FUKA.v2.4.4.x86_64-unknown-freebsd-mpi+mpich.tar.gz"
 [[FUKA]]
 arch = "x86_64"
-git-tree-sha1 = "89fc2d440e97a3350fb210749cc17018ab633c90"
+git-tree-sha1 = "9386f642caa1501a3b4ff91ccabebb2302ed6505"
 mpi = "mpitrampoline"
 os = "freebsd"
 
     [[FUKA.download]]
-    sha256 = "e151497238b1147cff9e924833aa091973440acfbca291cedd749a4587d678d9"
-    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.3.1+0/FUKA.v2.3.1.x86_64-unknown-freebsd-mpi+mpitrampoline.tar.gz"
+    sha256 = "409b3890d8dd82591d6a116ed0c06ab94d630e625b09fd11cfb0ee324f7df271"
+    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.4.4+0/FUKA.v2.4.4.x86_64-unknown-freebsd-mpi+mpitrampoline.tar.gz"
 [[FUKA]]
 arch = "x86_64"
-git-tree-sha1 = "af3657cc1a944a05db5f18ae2a518a9eb2881d4f"
+git-tree-sha1 = "b1fd2b7c640176d53e08791233014971831e6804"
 mpi = "openmpi"
 os = "freebsd"
 
     [[FUKA.download]]
-    sha256 = "879fde7b7d4c5cda48485a40c62804e1fdaac5c8088cfc43c162c71a6a81b38c"
-    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.3.1+0/FUKA.v2.3.1.x86_64-unknown-freebsd-mpi+openmpi.tar.gz"
+    sha256 = "b9690b56a2e895d4378048fad492d31d9836365788922f8f2cac83f0ea52dff1"
+    url = "https://github.com/JuliaBinaryWrappers/FUKA_jll.jl/releases/download/FUKA-v2.4.4+0/FUKA.v2.4.4.x86_64-unknown-freebsd-mpi+openmpi.tar.gz"
