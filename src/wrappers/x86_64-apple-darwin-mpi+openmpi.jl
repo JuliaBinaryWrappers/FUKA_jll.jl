@@ -3,6 +3,7 @@ export fuka_bbh_reader, fuka_bbh_solve, fuka_bh_reader, fuka_bh_solve, fuka_bhns
 
 using FFTW_jll
 using GSL_jll
+using MUMPS_jll
 using SCALAPACK32_jll
 using libblastrampoline_jll
 using OpenMPI_jll
@@ -27,7 +28,7 @@ JLLWrappers.@declare_executable_product(fuka_ns_isotropic_solve)
 JLLWrappers.@declare_executable_product(fuka_ns_isotropic_reader)
 JLLWrappers.@declare_executable_product(fuka_ns_diffrot_setup_from_iso)
 function __init__()
-    JLLWrappers.@generate_init_header(FFTW_jll, GSL_jll, SCALAPACK32_jll, libblastrampoline_jll, OpenMPI_jll, MPIPreferences)
+    JLLWrappers.@generate_init_header(FFTW_jll, GSL_jll, MUMPS_jll, SCALAPACK32_jll, libblastrampoline_jll, OpenMPI_jll, MPIPreferences)
     JLLWrappers.@init_library_product(
         libkadath,
         "lib/libkadath.dylib",
